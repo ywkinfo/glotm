@@ -11,6 +11,57 @@ export type {
   BriefTimeSensitive
 } from "./archiveLegacy";
 
+const euipoTimeLimitEquityDaysAlignmentIssue: BriefIssue = {
+  slug: "2026-11-euipo-time-limit-equity-days-alignment",
+  title:
+    "2026년 11월 Hot Global TM Brief | EUIPO 절차 개정, 1심과 심판부 실무 통일 — '은혜일(Equity Days)' 폐지와 기한연장·중지 기준 정비",
+  summary:
+    "EUIPO(유럽연합 지식재산청)가 1심과 심판부(Boards of Appeal) 간의 절차 불일치를 해소하기 위해 시행한 기한연장·절차중지·기한 관리 개정 실무가 유럽 상표(EUTM) 분쟁에 본격 적용되고 있습니다. 가장 중대한 변경은 1심에서 기한연장 신청이 기각될 때 관행적으로 부여되던 추가 유예기간('Equity Days')이 전면 폐지된 것입니다. 연장이 거절되면 곧바로 원래 기한으로 종결되므로 마감 직전 불확실한 연장 신청은 치명적인 기한 도과로 이어집니다. 반면 2차 단독 기한연장 시에는 입증 서류 제출 부담이 완화되어 사유 소명만으로 허가되며, 양 당사자 공동 절차중지는 1차 6개월, 2차 18개월로 기간이 표준화되었습니다. 또한 공식 통지서에는 추상적 계산 대신 명시적 캘린더 만료일자가 표기됩니다. 유럽 진출 기업의 IP 및 법무팀은 EUTM 이의신청 및 심판 일정 관리 캘린더를 점검해야 합니다.",
+  cadenceLabel: "주간 브리프",
+  publishedAt: "2026-11-08T00:00:00.000Z",
+  jurisdictions: [
+    "Europe",
+    "Opposition",
+    "Procedure"
+  ],
+  bodyParagraphs: [
+    "EUIPO(유럽연합 지식재산청)의 1심(First Instance)과 심판부(Boards of Appeal) 간 절차 실무를 일치시키는 개정 지침이 2026년 7월 1일부터 시행된 이후, 유럽 상표(EUTM) 이의신청 및 심판 실무 전반에 정착되고 있습니다. EUIPO는 공식 고지를 통해 당사자 간 절차의 예측 가능성을 높이고 불필요한 서류 부담을 줄이기 위해 기한연장, 절차중지(Suspension), 만료일 산정 방식을 표준화했다고 밝혔습니다.",
+    "이번 개정에서 실무상 가장 주의해야 할 핵심 변경은 '은혜일(Equity Days)'의 전면 폐지입니다. 종전 1심 실무에서는 마감 직전 제출된 기한연장 신청이 이유 불충분 등으로 기각되더라도, 당사자에게 서류를 최종 제출할 수 있도록 며칠간의 추가 유예기간(Equity Days)을 관행적으로 부여했습니다. 그러나 개정 이후 이 관행이 공식 폐지되어 심판부와 동일하게 연장 거절 즉시 원래 지정된 기한으로 절차가 종결됩니다. 따라서 연장 승인을 막연히 기대하고 마감 당일까지 본안 답변서나 증거 제출을 미루다가 연장이 불허될 경우, 추가 기회 없이 곧바로 기한 도과(답변 미제출에 따른 권리 상실 또는 패소)에 처하게 됩니다.",
+    "반면 단독 기한연장(Extension of time limits)의 신청 절차는 대폭 간소화되었습니다. 1차 연장에 이어 2차로 단독 기한연장을 신청할 때, 종전에는 객관적 증빙 서류(Supporting documentation)를 반드시 첨부해야 했으나, 이제는 신청서 본문에 연장이 필요한 합리적인 사유를 구체적으로 기재하는 것만으로 허가를 받을 수 있습니다. 입증 서류를 준비하느라 마감을 놓치던 실무적 부담은 줄어든 셈입니다.",
+    "분쟁 당사자 간 합의 협상(Settlement)을 위한 공동 절차중지(Suspension) 기간도 명확하게 표준화되었습니다. 당사자가 신청서에 몇 개월을 기재하든 관계없이, 양 당사자가 합의하여 요청하는 1차 절차중지는 무조건 6개월, 2차 절차중지는 18개월로 고정 부여됩니다. 다만 중지 기간 중이라도 어느 일방 당사자가 절차 재개를 신청하면 언제든지 중지가 종료되고 본안 절차가 재개됩니다. 이와 함께 EUIPO의 공식 통지서에 '통지 수령일로부터 2개월' 같은 추상적 기간 대신 '2026년 12월 15일'과 같은 명시적인 캘린더 만료일(Exact calendar dates)이 직접 기재되어 기산일 계산 착오의 여지가 차단되었습니다.",
+    "유럽에 상표를 출원해 심사·이의 절차를 진행 중이거나 분쟁 상대방과 협상 중인 한국 기업은 사내 기한 관리 캘린더와 현지 대리인과의 소통 방식을 즉시 점검해야 합니다. 특히 마감이 임박한 상태에서의 연장 신청은 지양하고, 연장이 필요한 경우 최소 1~2주 전에 조기 접수하여 만일의 불허 결정에 대비한 안전 마진을 확보해야 합니다."
+  ],
+  items: [
+    {
+      id: "euipo-time-limit-equity-days-alignment",
+      headline:
+        "EUIPO 1심의 '은혜일'이 사라졌습니다 — 이의신청·심판 대응 시 기한연장 불허 리스크에 대비하고 사내 캘린더를 점검해야 합니다",
+      whatChanged:
+        "EUIPO의 1심 및 심판부 절차 실무 정합 조치(2026-07-01 시행, 2026-07-17 고지)로 네 가지 핵심 변경이 적용 중입니다. ① 1심에서 기한연장 신청 기각 시 관행적으로 주어지던 추가 은혜일(Equity Days)이 전면 폐지되어 기각 즉시 원래 기한으로 절차가 종결됩니다. ② 2차 단독 기한연장 신청 시 별도 증빙 서류 제출 의무가 면제되고 신청서 내 합리적 사유 소명만으로 허가됩니다. ③ 양 당사자의 공동 절차중지(Suspension) 기간이 1차 6개월, 2차 18개월로 일괄 표준화되었습니다. ④ 공식 통지서에 정확한 만료 일자가 캘린더 날짜로 표기됩니다.",
+      whoShouldCare:
+        "유럽연합 상표(EUTM)를 출원 중이거나 이의신청(Opposition)·취소심판에 계류 중인 기업의 IP·법무팀, 유럽 현지 대리인과의 기한 캘린더를 조율하는 상표 운영 담당, 합의 협상(Settlement)을 진행 중인 브랜드 관리자.",
+      whyItMatters:
+        "기존에는 1심에서 마감 직전 기한연장을 신청했다가 거절당해도 며칠간의 은혜일(Equity Days)이 부여되어 즉시 최종 서류를 낼 수 있는 안전장치가 있었습니다. 이번 개정으로 은혜일이 완전히 폐지되어 연장 기각 시 즉각적인 기한도과(서면 미제출에 따른 권리 상실 또는 패소)가 발생합니다. 따라서 연장 승인을 낙관하고 마감 당일까지 본안 작성을 미루던 관행은 즉시 폐기되어야 합니다.",
+      nextAction:
+        "① 현재 계류 중인 EUTM 이의신청 및 심판 사건 목록을 정리하고, 각 사건의 마감 기한을 재확인합니다. ② 기한연장이 필요한 사건은 마감 직전이 아닌 최소 1~2주 전에 조기 신청하도록 현지 대리인과 커뮤니케이션합니다. ③ 2차 연장 시 입증자료 준비에 시간을 쓰기보다 신청서 본문의 사유 소명에 집중합니다. ④ 분쟁 상대방과 협상 중인 사건은 6개월 또는 18개월 중지 기간을 고려해 라이선스·공존협정 협상 마일스톤을 재설계합니다.",
+      relatedGuideLinks: [
+        {
+          label: "EuTm 제7장 · 이의신청과 공존 전략",
+          href: `${getProductPathBySlug("europe")}/chapter/제7장-이의신청과-공존-전략`
+        },
+        {
+          label: "EuTm 제6장 · 심사와 절대적 거절 대응",
+          href: `${getProductPathBySlug("europe")}/chapter/제6장-심사와-절대적-거절-대응`
+        },
+        {
+          label: "EuTm 제8장 · 등록 후 사용·갱신·증거 관리",
+          href: `${getProductPathBySlug("europe")}/chapter/제8장-등록-후-사용-갱신-증거-관리`
+        }
+      ]
+    }
+  ]
+};
+
 const wipoMadridRulesRepresentativeCancellationEmailIssue: BriefIssue = {
   slug: "2026-11-wipo-madrid-rules-representative-cancellation-email",
   title:
@@ -701,6 +752,7 @@ const cnipaImplementingRulesDraftIssue: BriefIssue = {
 };
 
 const briefIssueSource: BriefIssue[] = [
+  euipoTimeLimitEquityDaysAlignmentIssue,
   wipoMadridRulesRepresentativeCancellationEmailIssue,
   cnipaImplementingRulesDraftIssue,
   jpoKumamotoDeadlineReliefIssue,

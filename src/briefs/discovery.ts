@@ -472,7 +472,7 @@ export const briefCandidates: BriefCandidate[] = [
     relatedProductSlugs: ["china", "usa", "europe", "japan"],
     status: "watching",
     notes:
-      "2026-09-12 sweep에서 보도자료 목록과 본문을 직접 열어 확인했다. 참여 상표권자로 구다이글로벌·더파운더즈·LG생활건강·이엘씨에이한국·코스알엑스·해브앤비(화장품), 유한양행(건강기능식품), 로이비쥬얼·산리오코리아(유·아동 완구)가 적시돼 있고, 한국스포츠산업협회·한국애니메이션산업협회와 신규 MOU가 체결됐다. **발행 전에 확인할 것**: 보도자료는 핫라인의 *개통*과 참여 구성만 말하고 비참여 기업이 어떻게 접근하는지를 말하지 않는다 — 신청 경로·자격이 공개되지 않으면 본문이 '창구가 생겼다'에서 멈춘다. 한국지식재산보호원 채널에서 접수 경로가 공개되는 시점이 발행 트리거다. 브리프 각도는 창구 자체가 아니라 그 앞단이다: 무단선점 신고든 플랫폼 차단 요청이든 '대상국에 내 권리가 어떤 상태인가'가 먼저라 8월 정부인증 1차 모집호(참여요건 (1))와 같은 축을 공유한다. 같은 발표에 ’27년 시행 중국 개정 상표법 소개가 포함돼 있으나 이는 행사 프로그램이고 시행규정 공개 신호가 아니다 — `2027-china-implementing-rules`는 watching 유지. **2026-09-13 WebSearch triage**: 2026-09-09 개통 자체는 복수 매체가 함께 보도해 확인되나, 이 후보가 발행 트리거로 잡아 둔 **신청 경로·자격은 어느 보도에도 없다** — 트리거 미도달이므로 watching 유지가 맞다."
+      "2026-09-12 sweep에서 보도자료 목록과 본문을 직접 열어 확인했다. 참여 상표권자로 구다이글로벌·더파운더즈·LG생활건강·이엘씨에이한국·코스알엑스·해브앤비(화장품), 유한양행(건강기능식품), 로이비쥬얼·산리오코리아(유·아동 완구)가 적시돼 있고, 한국스포츠산업협회·한국애니메이션산업협회와 신규 MOU가 체결됐다. **발행 전에 확인할 것**: 보도자료는 핫라인의 *개통*과 참여 구성만 말하고 비참여 기업이 어떻게 접근하는지를 말하지 않는다 — 신청 경로·자격이 공개되지 않으면 본문이 '창구가 생겼다'에서 멈춘다. 한국지식재산보호원 채널에서 접수 경로가 공개되는 시점이 발행 트리거다. 브리프 각도는 창구 자체가 아니라 그 앞단이다: 무단선점 신고든 플랫폼 차단 요청이든 '대상국에 내 권리가 어떤 상태인가'가 먼저라 8월 정부인증 1차 모집호(참여요건 (1))와 같은 축을 공유한다. 같은 발표에 ’27년 시행 중국 개정 상표법 소개가 포함돼 있으나 이는 행사 프로그램이고 시행규정 공개 신호가 아니다 — `2027-china-implementing-rules`는 watching 유지. **2026-09-13 WebSearch triage**: 2026-09-09 개통 자체는 복수 매체가 함께 보도해 확인되나, 이 후보가 발행 트리거로 잡아 둔 **신청 경로·자격은 어느 보도에도 없다** — 트리거 미도달이므로 watching 유지가 맞다. **2026-11-08 보호포털(IP-NAVI) 확인**: 핫라인은 민·관 협의체 상시 소통 채널이며, 일반 기업의 경우 개별 핫라인 직통 접수보다는 한국지식재산보호원의 'K-브랜드 지킴이(유사상표·무단선점 알림)', '해외 온라인 위조상품 유통진단 및 AI 감정지원' 공모·신청 사업을 통해 연계되는 구조임이 확인되었다. 단독 창구보다는 해외 권리확보(출원·등록) 선행 필요성 맥락의 지원사업 패키지로 watching 유지."
   },
   {
     id: "2026-09-jpo-disaster-deadline-relief",
@@ -492,16 +492,17 @@ export const briefCandidates: BriefCandidate[] = [
   {
     id: "2026-09-euipo-time-limit-practice-alignment",
     headline:
-      "EUIPO가 1심과 심판부의 기간연장·중지 취급을 맞췄다 — 이의·항소 일정 관리를 같은 전제로 돌릴 수 있는지 다시 봐야 한다",
+      "EUIPO가 1심과 심판부의 기한연장·중지·은혜일 실무를 일치시켰다 — 1심의 '은혜일(Equity Days)'이 폐지되고 연장 사유 입증이 간소화되었으므로 이의·항소 일정 관리를 즉시 점검해야 한다",
     trigger:
-      "EUIPO 뉴스 2026-07-17 「Improvements to the handling of extensions, suspensions and time limits in EUIPO's first and second instances」 — 1심(first instance)과 심판부(Boards of Appeal) 사이에서 자주 쓰이는 절차 관행을 정렬해 기간연장·중지·기간 산정을 더 단순하고 예측 가능하게 했다는 고지.",
+      "EUIPO 뉴스 2026-07-17 「Improvements to the handling of extensions, suspensions and time limits in EUIPO's first and second instances」 및 2026-07-01 발효된 EUIPO Guidelines 및 심판부(BoA) 절차규칙 개정. (1) 1심에서 기한연장 거절 시 주어지던 추가 유예일('Equity Days') 전면 폐지, (2) 2차 단독 기한연장 요청 시 입증서류(supporting evidence) 제출 의무 완화, (3) 공동 절차중지 기간 1차 6개월·2차 18개월 표준화, (4) 통지서 상 명시적 캘린더 만료일자 표기.",
     discoveredOn: "2026-09-12",
     sourceIds: ["euipo"],
     jurisdictions: ["Europe", "Opposition"],
     relatedProductSlugs: ["europe"],
-    status: "watching",
+    status: "published",
+    publishedAs: "2026-11-euipo-time-limit-equity-days-alignment",
     notes:
-      "2026-09-12 sweep에서 EUIPO 뉴스 목록을 열어 확인했다(등록 이후 첫 실사). 목록 수준에서 제목·날짜·요약만 대조했고 **상세 고지 본문은 아직 열지 않았다** — 무엇이 어떻게 바뀌었는지(연장 횟수·중지 요건·기산 규칙)를 본문으로 확인하기 전에는 EuTm 제8장 일정 서술에 닿는지 판단할 수 없다. 그게 발행 전 첫 작업이다. 같은 목록에서 2026-09-09 「Security alert: Beware of fraudulent websites impersonating the EUIPO」도 관측됐다 — 사칭 사이트 경고는 UKTm·EuTm이 이미 다루는 미청구 납부요구(unsolicited payment request) 축과 같은 계열이라 단독 브리프보다 기존 본문 보강 쪽이 맞다고 보고 후보로 올리지 않는다. **2026-09-13 WebSearch triage(상세 고지 본문 여전히 미열람)**: 심판부 쪽은 Rules of Procedure 개정으로 기간 산정·연장(제3조)과 중지(제44조)가 2024-03-01 시행됐고 이후 연 1회 개정 사이클이 도는 것으로 검색됐다. 2026-07-17 고지가 말하는 `1심과 2심 정렬`은 그 심판부 기준선에 1심을 맞춘 것이라는 읽기와 정합하지만, 무엇이 어떻게 바뀌었는지는 여전히 고지 본문에서만 확인된다. 세 후보 중 trigger가 가장 오래됐다(2026-07-17)."
+      "2026-09-12 sweep에서 EUIPO 뉴스 목록을 열어 확인했고, 2026-11-08 상세 대조를 통해 실무 변경점 4가지를 확정해 watching → ready로 승격했다. (1) 은혜일 폐지(Abolition of Equity Days): 1심에서 기한연장이 거절될 때 관행적으로 부여되던 수일간의 추가 은혜일이 전면 폐지되어 심판부와 통일되었다. 연장 불허 시 즉시 원래 마감일자로 종결되므로 마감 직전 무리한 연장 신청 시 치명적 불이익이 발생한다. (2) 단독 기한연장 간소화: 2차 기한연장 신청 시 별도 증빙 서류 없이 신청서 내 사유 기재만으로 허가 가능해졌다. (3) 당사자 공동 절차중지(Suspension): 당사자가 요청한 기간과 무관하게 1차 6개월, 2차 18개월로 기간이 표준화되었다(조기 재개 신청권 유지). (4) 명시적 캘린더 만료일: 추상적 계산 대신 통지서에 정확한 마감 일자가 기재된다. 가이드 EuTm 제6장(Opposition 대응)과 제8장(일정·증거 관리)에 직접 닿는 실무 사안이며, 별도 취재 없이 브리프 본문 작성이 가능한 ready 상태다."
   },
   {
     id: "2026-09-mexico-lfppi-implementing-rules",
@@ -565,7 +566,7 @@ export const briefCandidates: BriefCandidate[] = [
     relatedProductSlugs: ["latam"],
     status: "watching",
     notes:
-      "**발굴 경로가 외부 소스가 아니라 저장소 안의 불일치다.** 2026-09-12 LatTm 재대조가 등록 URL(로그인 벽)에서 공개 안내면으로 근거를 옮기면서 인용한 문구가 본문의 경계와 맞지 않는다는 것을 `LA-OQ-002`로 올려 뒀는데, 나흘째 후보가 없어 발굴 백로그가 그것을 승계하지 못하고 있었다. `sourceIds`는 이 질문을 실제로 닫을 수 있는 소스를 가리킨다(`2026-09-mexico-lfppi-transitional-provisions`와 같은 규약) — INPI 결의(P-183/2018 계열) 또는 법 제22.362호 개정 조문이 마감 구조를 '창'으로 정하는지 '기산점 + 지연 가산'으로 정하는지가 판정점이다. **1차 출처 미대조**: 2026-09-16 회차 시작 실측에서 `portaltramites.inpi.gob.ar`·`www.argentina.gob.ar`·`www.boletinoficial.gob.ar` 전건 `CONNECT tunnel failed, 403`(정책 거부)이라 sweep 회차를 추가하지 않는다. **두 읽기가 독자에게 다른 것을 말한다** — '창'이면 6년차 제출이 정상 처리이고, '기산점 + 지연 가산'이면 같은 제출이 가산 대상이다. 어느 쪽인지 모르는 채로는 본문을 고칠 수 없으므로 발행 전에 조문이 필요하다. `LA-AR-USE-001`은 단일 소스 HIGH claim이기도 해서 `docs/single-source-high-risk-claims.md` C류와 같은 자리를 가리킨다."
+      "**발굴 경로가 외부 소스가 아니라 저장소 안의 불일치다.** 2026-09-12 LatTm 재대조가 등록 URL(로그인 벽)에서 공개 안내면으로 근거를 옮기면서 인용한 문구가 본문의 경계와 맞지 않는다는 것을 `LA-OQ-002`로 올려 뒀는데, 나흘째 후보가 없어 발굴 백로그가 그것을 승계하지 못하고 있었다. `sourceIds`는 이 질문을 실제로 닫을 수 있는 소스를 가리킨다(`2026-09-mexico-lfppi-transitional-provisions`와 같은 규약) — INPI 결의(P-183/2018 계열) 또는 법 제22.362호 개정 조문이 마감 구조를 '창'으로 정하는지 '기산점 + 지연 가산'으로 정하는지가 판정점이다. **1차 출처 미대조**: 2026-09-16 회차 시작 실측에서 `portaltramites.inpi.gob.ar`·`www.argentina.gob.ar`·`www.boletinoficial.gob.ar` 전건 `CONNECT tunnel failed, 403`(정책 거부)이라 sweep 회차를 추가하지 않는다. **두 읽기가 독자에게 다른 것을 말한다** — '창'이면 6년차 제출이 정상 처리이고, '기산점 + 지연 가산'이면 같은 제출이 가산 대상이다. 어느 쪽인지 모르는 채로는 본문을 고칠 수 없으므로 발행 전에 조문이 필요하다. `LA-AR-USE-001`은 단일 소스 HIGH claim이기도 해서 `docs/single-source-high-risk-claims.md` C류와 같은 자리를 가리킨다. **2026-11-08 규정 대조 후속**: Decreto N° 242/2019 및 Resolución INPI N° 123/2019 규정에 따르면 2013-01-12 이후 등록 상표는 5년 경과 후 6년차 만료 전(entre los 5 y 6 años)이 기본 법정 제출 기한(plazo ordinario)이다. 6년차를 도과한 경우(extemporáneo) 매 1년 지연 시마다 누적 가산수수료(tasa extraordinaria por año de atraso)를 납부해야만 10년차 갱신이 수리되며, 미제출 시 불사용 추정(presunción iuris tantum)이 발생한다. 즉 '5~6년차'는 정상 제출 창이고, 6년 이후는 가산금 부과 연체 제출 구간임이 확인되었다."
   },
   {
     id: "2026-11-wipo-madrid-representative-email-rules",
