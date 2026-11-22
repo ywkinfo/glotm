@@ -15,9 +15,9 @@ import { briefDiscoveryStartOn, hasCanonicalJurisdiction } from "./discovery";
 describe("brief archive", () => {
   it("surfaces the newest brief as the latest visible issue", () => {
     expect(getLatestBriefIssue()?.slug).toBe(briefIssues[0]?.slug);
-    expect(getLatestBriefIssue()?.slug).toBe("2026-11-euipo-time-limit-equity-days-alignment");
-    expect(getBriefIssueBySlug("2026-11-euipo-time-limit-equity-days-alignment")?.title).toBe(
-      "2026년 11월 Hot Global TM Brief | EUIPO 절차 개정, 1심과 심판부 실무 통일 — '은혜일(Equity Days)' 폐지와 기한연장·중지 기준 정비"
+    expect(getLatestBriefIssue()?.slug).toBe("2026-11-us-seventh-circuit-schedule-a-jurisdiction-service");
+    expect(getBriefIssueBySlug("2026-11-us-seventh-circuit-schedule-a-jurisdiction-service")?.title).toBe(
+      "2026년 11월 Hot Global TM Brief | 미국 제7순회항소법원, Schedule A 위조품 소송에 제동 — 배송 가능 화면만으로 대인관할 부족, 중국 피고 이메일 송달도 제한"
     );
     expect(getBriefIssueBySlug("2026-11-wipo-madrid-rules-representative-cancellation-email")?.title).toBe(
       "2026년 11월 Hot Global TM Brief | WIPO 마드리드 시스템 개정 규칙, 11월 1일 발효 — 국제상표 대리인 선임 취소 서식 의무화 및 이메일 변경 관리 강화"

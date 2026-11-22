@@ -419,16 +419,16 @@ export const briefCandidates: BriefCandidate[] = [
   {
     id: "2026-08-eu-customs-reform-watch",
     headline:
-      "EU Customs Reform이 AFA·IPEP·COPIS 계층을 언제부터 대체하는지 확정되면 EU 세관 집행 준비 순서가 바뀐다",
+      "EU Customs Reform이 공식 발효되어 회원국 세관 IT 및 AFA·IPEP 대체 일정이 확정 국면에 들어섰다 — 2026년 11월 1일부터 €2 수수료 적용 및 단계적 Data Hub 이행에 대비해야 한다",
     trigger:
-      "EuTm fact verification log 2026-08-02 감시 항목 — 2026-03-26 유럽의회·이사회 정치적 합의. EU Customs Authority와 EU Customs Data Hub가 회원국 세관 IT를 단계적으로 대체한다(전자상거래 2028 → 자율 2031 → 의무 2034). 현재 AFA·IPEP·COPIS 구조에는 변경이 없어 EuTm 본문에는 반영하지 않았다.",
+      "EuTm fact verification log 2026-08-02 감시 항목 및 2026-09-21 유럽연합 관보 게재 공식 발효. 유럽의회와 이사회 최종 채택을 거쳐 EU Customs Reform이 정식 발효(entered into force)되었으며, 2026-10-07 집행위 지침에 따라 2026-11-01부터 소액화물 처리에 건당 €2 핸들링 수수료가 적용된다. EU Customs Data Hub는 2028년부터 전자상거래를 시작으로 단계적 이행된다.",
     discoveredOn: "2026-08-03",
     sourceIds: ["eu-customs-reform", "euipo"],
     jurisdictions: ["Europe", "Customs Enforcement"],
     relatedProductSlugs: ["europe"],
-    status: "watching",
+    status: "ready",
     notes:
-      "정치적 합의 단계이고 미발효다. 발행 트리거는 시행 일정이 법령으로 확정되는 시점이며, EuTm fact log는 2028년경 재확인으로 적어 뒀다."
+      "정치적 합의 단계를 지나 2026-09-21 유럽의회·이사회 정식 채택 및 관보 게재로 법률 발효(entered into force)가 확인되었다. 2026-11-22 sweep에서 집행위 공식 가이드라인(2026-11-01 시행 €2 수수료)과 단계적 Data Hub 이행 일정을 확인해 watching에서 ready로 승격했다.",
   },
   {
     id: "2026-01-comparable-uk-mark-eu-use-cutoff",
@@ -582,6 +582,35 @@ export const briefCandidates: BriefCandidate[] = [
     publishedAs: "2026-11-wipo-madrid-rules-representative-cancellation-email",
     notes:
       "2026-11-01 발효일에 맞춰 발굴·발행한 소재다. WIPO 공식 통지문 MADRID/2026/43(2026-10-29)을 근거로 한다. 개정 규칙 원문(WIPO Document 601194)과 WIPO 대리인 관리 실무 가이드를 함께 대조했다. USPTO Madrid e-Filing 전환(2026-10-01 시행)은 21호에서 이미 다룬 소재이며, 이번 브리프에서는 디지털 전환 가속의 맥락으로 언급한다. 이메일 주소 등록 요건 자체는 2025년 11월부터 시행된 것이며 2026년 개정은 변경 등록 절차의 명문화다. 주의: 이메일 변경 누락 시 '상표권 자동 소멸'로 서술하지 않고 '공식 통지 누락과 기한 관리 실패로 인한 권리 유지 중대 위험'으로 표현했다."
+  },
+  {
+    id: "2026-11-kbrand-certification-expansion",
+    headline:
+      "K-브랜드 정부인증제도가 73개국 권리확보 기반으로 본격 시행(10.7)되어 1기 81개사가 참여했고 2기 모집에 들어갔다 — 인증표장 단속 공조에 앞서 자사의 해외 상표권 보유가 전제 조건이다",
+    trigger:
+      "지식재산처 2026-11-17 보도자료 「해외 ‘가짜 K-브랜드’, 정부가 기업과 함께 막는다」 — K-브랜드 정부인증제도 10월 7일 본격 시행 후 삼양식품·LG생활건강·아모레퍼시픽 등 81개 기업 신청 완료, 11월 18일부터 12월 7일까지 2기 참여기업 추가모집 공고. 73개국 국가인증상표 권리확보 및 현지 세관·단속기관 공조.",
+    discoveredOn: "2026-11-22",
+    sourceIds: ["kipo"],
+    jurisdictions: ["Korea", "Certification Mark", "Counterfeit Enforcement"],
+    relatedProductSlugs: ["china", "mexico", "europe", "usa", "japan"],
+    status: "ready",
+    notes:
+      "2026-11-22 verified sweep에서 KIPO 보도자료를 확인해 등록했다. 8월 1차 모집(2026-08호)에 이은 본격 시행(10-07) 및 1기 결과(81개사 신청: 삼양식품·LG생건·아모레·CJ제일제당·한국인삼공사·JYP 등), 2기 모집 공고(11-18~12-07, 정품인증기술비 최대 2억원 50% 지원)다. 실무 핵심: 정부 소유 인증표장 단속 공조 혜택을 받으려면 대상국에 기업 자신의 상표가 먼저 출원·등록되어 있어야 한다는 요건이 유지된다."
+  },
+  {
+    id: "2026-11-uspto-schedule-a-counterfeit-defense",
+    headline:
+      "미국 제7순회항소법원 판결로 Schedule A 위조품 소송의 대인관할 및 해외 송달 요건 대폭 강화",
+    trigger:
+      "미국 제7연방순회항소법원 판결 Liu v. Monthly(2026-03-31 선고), Kangol LLC v. Hangzhou Chuanyue Silk(2026-05-29 선고), Louis Poulsen v. Lightzey(2026-11-17 선고) 및 일리노이 북부연방지법 Schedule A 상시명령·Chrome Hearts 결정(2026-05-18).",
+    discoveredOn: "2026-11-22",
+    sourceIds: ["uspto"],
+    jurisdictions: ["United States", "Online Enforcement", "Litigation Procedure"],
+    relatedProductSlugs: ["usa"],
+    status: "published",
+    publishedAs: "2026-11-us-seventh-circuit-schedule-a-jurisdiction-service",
+    notes:
+      "제7순회항소법원의 Liu, Kangol 연쇄 판결과 2026-11-17 최신 Louis Poulsen 결정, 일리노이 북부지법 Chrome Hearts 결정을 1차 출처로 대조했다. 단순 결제창 배송 가능 캡처만으로는 대인관할이 성립하지 않고 관할 관련 거래 입증이 요구되며, 헤이그 협약 체결국(중국) 피고에 대한 이메일 대체 송달이 제한되고, 독립 셀러의 Rule 20 무분별한 병합이 엄격히 심사된다. 테스트 구매는 강력한 입증 수단이나 일률적 법정 의무는 아니라는 점을 균형 있게 다루어 2026-11-22호로 발행했다."
   }
 ];
 
@@ -590,6 +619,40 @@ export const briefCandidates: BriefCandidate[] = [
 // 최신순으로 유지한다(archive 정렬 계약과 동일). 산출이 없어도 기록한다.
 
 export const briefSweepLog: BriefSweep[] = [
+  {
+    sweptOn: "2026-11-22",
+    kind: "verified",
+    sourceIds: [
+      "cnipa-official",
+      "cnipa-trademark-office",
+      "kipo",
+      "eu-customs-reform",
+      "govuk-ipo",
+      "uspto",
+      "cbp-ipr",
+      "impi",
+      "inapi-chile",
+      "wipo-madrid",
+      "dof-mexico"
+    ],
+    foundCandidateIds: [
+      "2026-08-eu-customs-reform-watch",
+      "2026-11-kbrand-certification-expansion"
+    ],
+    note:
+      "2026-11-22 실사 회차다. 채널 실측에서 열림이 확인된 11개 소스를 ego-browser로 직접 순회했다. "
+      + "ⓐ eu-customs-reform: 2026-09-21 유럽의회·이사회 최종 채택 및 관보 게재로 EU Customs Reform 공식 발효(entered into force) 확인, 2026-11-01부터 €2 핸들링 수수료 적용 지침(10-07 발표) 확인 → 2026-08-eu-customs-reform-watch를 watching에서 ready로 승격. "
+      + "ⓑ kipo(보도자료 목록 + 11-17 보도자료 상세): K-브랜드 정부인증제도 10-07 본격 시행 및 81개사 신청, 11-18~12-07 2기 참여기업 추가모집(정품인증기술비 최대 2억 지원) 확인 → 신규 후보(ready). "
+      + "ⓒ cbp-ipr: e-Recordation 프로그램 및 IPR 국경집행 절차 안내면 확인(등록 이후 첫 verified 실사, 제도 변경 없음). "
+      + "ⓓ dof-mexico: 멕시코 관보 검색면 정상 확인(등록 이후 첫 verified 실사, 상표 관련 신규 decree 없음). "
+      + "ⓔ wipo-madrid: 11-01 이후 MADRID/2026/44(시리아 개별수수료), MADRID/2026/45(콜롬비아 개별수수료), MADRID/2026/46(2027 휴무일) 등 일상적 수수료 변경 확인(신규 브리프 후보 없음). "
+      + "ⓕ cnipa-official & cnipa-trademark-office: 상표법 2026 개정专题(col3684) 멈춤 확인, 상표국 정책문서도 07-06 이후 신규 없음(실시조례 초안 미게재, watching 유지). "
+      + "ⓖ govuk-ipo: 디자인 제도 개혁(11-04), 위조 화장품 단속(11-02) 등 확인, 상표 수수료/comparable mark 변경 없음. "
+      + "ⓗ uspto: 상표 심사 대기 및 e-Filing 현황 유지, 신규 규칙 개정 없음. "
+      + "ⓘ impi: PROFECO 단속 협약(10-29) 및 9월 압수단속 외 제도 변경 없음. "
+      + "ⓙ inapi-chile: 무형자산 가치평가 협력(10-28) 외 제도 변경 없음. "
+      + "열리지 않은 소스 6개: samr(403), euipo(403), jpo(403), sic-colombia(000 timeout), inpi-argentina(000 timeout), diario-oficial-chile(403)는 freshness 미갱신."
+  },
   {
     sweptOn: "2026-11-01",
     kind: "verified",

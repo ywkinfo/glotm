@@ -11,6 +11,54 @@ export type {
   BriefTimeSensitive
 } from "./archiveLegacy";
 
+const usSeventhCircuitScheduleAIssue: BriefIssue = {
+  slug: "2026-11-us-seventh-circuit-schedule-a-jurisdiction-service",
+  title:
+    "2026년 11월 Hot Global TM Brief | 미국 제7순회항소법원, Schedule A 위조품 소송에 제동 — 배송 가능 화면만으로 대인관할 부족, 중국 피고 이메일 송달도 제한",
+  summary:
+    "2026년 미국 제7연방순회항소법원은 Liu v. Monthly(3월 31일) 및 Kangol LLC v. Hangzhou Chuanyue Silk(5월 29일) 판결을 통해 해외 온라인 위조품 판매자를 대량 제소하는 Schedule A 소송의 대인관할 및 해외 송달 요건을 엄격하게 적용했습니다. Liu 사건에서는 일리노이주 배송 가능성을 보여주는 결제창 캡처만으로는 해당 피고의 주 내 상업적 활동을 충분히 입증하지 못한다고 판단했습니다. Kangol 사건에서는 헤이그 송달협약이 적용되는 경우 중국 피고에 대한 이메일 송달은 허용되지 않는다고 판단했습니다. 여기에 더해 일리노이 북부연방지법은 Chrome Hearts 사건(5월 18일) 등을 통해 독립된 판매자들의 무분별한 피고 병합(Rule 20)을 엄격히 심사하고 있습니다. 한편 2026년 11월 17일 선고된 Louis Poulsen 결정은 테스트 구매가 없는 소 제기가 곧바로 부당한 소송으로 변호사 비용 배상 대상이 되는 것은 아니라고 보아 균형을 맞췄습니다. 이에 따라 미국 내 온라인 위조품 단속을 추진하는 한국 기업은 Schedule A의 전면 폐기가 아닌, 피고별 관할 근거, 거래 객관 자료 확보, 적법한 송달 경로 중심의 정밀한 절차 재설계에 착수해야 합니다.",
+  cadenceLabel: "주간 브리프",
+  publishedAt: "2026-11-22T00:00:00.000Z",
+  jurisdictions: [
+    "United States",
+    "Online Enforcement",
+    "Litigation Procedure"
+  ],
+  bodyParagraphs: [
+    "미국 이커머스 플랫폼(아마존, 이베이, 테무, 쇼피파이 등)에서 유통되는 해외 직구 위조상품에 대해 국내 소비재 기업들이 활용해 온 핵심 무기는 시카고 연방지방법원(일리노이 북부연방지법) 중심의 'Schedule A 소송'이었습니다. Schedule A 소송은 수십~수백 개의 익명 온라인 셀러 계정을 하나의 소장에 묶어(Schedule A 명단), 피고 모르게 비공개(Ex parte / Under seal)로 임시금지명령(TRO)과 페이팔·아마존 등의 결제 정산계좌 동결을 신속히 이끌어내는 집행 모델로 널리 쓰여 왔습니다. 그러나 2026년 들어 제7연방순회항소법원(7th Cir.)과 일리노이 북부연방지법이 관할, 송달, 당사자 병합 전반에 걸쳐 사법적 통제를 강화하면서 종전의 관행적 진행 방식에 실무적 궤도 수정이 불가피해졌습니다.",
+    "첫째, 대인관할(Personal Jurisdiction)의 문턱이 대폭 높아졌습니다. 2026년 3월 31일 제7순회항소법원은 Liu v. Monthly(170 F.4th 1090) 판결에서 원고가 제출한 결제창 화면 캡처만으로는 일리노이주 법원의 대인관할을 인정하기에 부족하다고 판단하여 기존 결석판결(Default Judgment)을 취소하고 사건을 각하했습니다. 원고는 피고의 온라인 숍 결제창에 일리노이 주소를 입력했을 때 배송비가 산출된다는 점을 들어 상호작용적 웹사이트(interactive website)를 통한 최소 접촉(Minimum Contacts)을 주장했으나, 법원은 실제 주문이나 판매로 이어지지 않은 단순 배송 가능 옵션만으로는 피고가 일리노이 시장을 의도적으로 겨냥(purposefully directed)했다고 볼 수 없다고 선을 그었습니다. 과거 NBA Properties 선례(2022)처럼 실제 테스트 주문 및 배송이 관할을 뒷받침한 사례와 대비되는 지점입니다. 다만 법원이 모든 사건에서 테스트 구매를 절대적 필수 요건으로 명령한 것은 아니며, 실제 판매 또는 그 밖의 실질적인 관할 내 상업적 접촉을 객관적으로 소명해야 한다는 점을 확립한 것입니다.",
+    "둘째, 해외 피고에 대한 이메일 송달의 위법성이 명확해졌습니다. 2026년 5월 29일 선고된 Kangol LLC v. Hangzhou Chuanyue Silk(177 F.4th 793) 판결에서 항소법원은, 피고의 소재지가 중국이고 주소를 확인할 수 있어 헤이그 송달협약(Hague Service Convention)이 적용되는 사건이라면 이메일 송달은 허용되지 않는다고 판시했습니다. 중국은 협약상 우편 송달(제10조)에 반대 의사를 명시한 국가이므로, 협약이 적용되는 한 이메일 송달 역시 적법한 송달로 인정될 수 없다는 취지입니다. 다만 협약 제1조에 따라 송달받을 피고의 주소를 합리적으로 알 수 없는 '주소 불명' 상황에는 협약이 적용되지 않으므로, 법원은 피고 주소가 합리적 조사에도 불구하고 불명이었는지를 추가 심리하도록 사건을 환송했습니다.",
+    "셋째, 다수 피고의 무분별한 일괄 병합에 대한 심사가 강화되었습니다. 2026년 5월 18일 일리노이 북부연방지법의 Chrome Hearts LLC 사건(No. 1:26-cv-00497)에서 법원은 단지 여러 판매자가 동일한 상표를 유사한 온라인 플랫폼에서 침해했다는 사실만으로는 연방민사소송규칙 제20조(Rule 20)의 병합 요건을 충족하지 못한다고 판단했습니다. 일리노이 북부연방지법 Kendall 수석판사의 Schedule A 상시명령(Standing Order) 등에서도 명시하듯, 공통 소유자, 거래의 실질적 연계, 공모 관계 등의 입증 없이 서로 독립된 수백 개 셀러를 단일 소장에 묶어 제소할 경우 피고 분리(Severance) 명령이나 각하를 마주하게 됩니다.",
+    "넷째, 사전 테스트 구매 없는 소 제기의 법적 성격에 관한 최신 균형 판단이 나왔습니다. 2026년 11월 17일 선고된 제7순회항소법원의 Louis Poulsen A/S v. Lightzey(No. 25-2048) 결정에서, 원고는 436명의 판매자를 일괄 제소하고 계좌 동결을 받았으나 피고 Lightzey가 미국 내 판매 실적이 전혀 없음을 소명하자 해당 피고에 대한 소송을 취하했습니다. 이에 피고는 약 14만 2천 달러의 변호사 비용을 청구했으나, 항소법원은 원고의 소 제기가 곧바로 변호사 비용을 물어내야 할 정도로 비합리적이거나 부당한 것은 아니라고 보아 비용 기각 결정을 유지했습니다(비선례적 결정). 즉, 테스트 구매의 결여가 소송 자체를 곧바로 악의적 제소로 낙인찍는 것은 아니지만, 실제 관할이 소명되지 않으면 소송 취하 및 동결 해제를 피할 수 없다는 실무적 현실을 보여줍니다.",
+    "결론적으로 이번 판례들은 한국 기업이 Schedule A 단속을 전면 폐기해야 함을 의미하지 않습니다. 대신 기존의 '스크린샷 수집 중심의 대량 소송'에서 탈피하여 '증거·관할·송달 중심의 선별적 정밀 타격'으로 절차를 재설계해야 합니다. 비용이 허용하는 범위 내에서 관할 주(State) 내 실제 거래 성립 및 배송 완료 증거를 사전에 확보하는 테스트 구매는 여전히 가장 안전하고 강력한 입증 수단이며, 테스트 구매가 어려운 고가품의 경우 다른 관할 연결 고리를 입증하거나 관할 증거개시(Jurisdictional Discovery) 가능성을 현지 대리인과 타진해야 합니다. 아울러 중국 피고에 대해서는 주소 파악을 위한 실질적 조사 기록을 남겨 헤이그 협약 배제 사유(주소 불명)를 소명하거나 적법한 송달 경로를 설계해야 합니다."
+  ],
+  items: [
+    {
+      id: "us-seventh-circuit-schedule-a-jurisdiction-service",
+      headline:
+        "미국 제7순회항소법원 판결로 Schedule A 위조품 소송의 대인관할 및 해외 송달 요건 대폭 강화",
+      whatChanged:
+        "미국 제7순회항소법원의 Liu(2026-03-31), Kangol(2026-05-29), Louis Poulsen(2026-11-17) 판결 및 일리노이 북부연방지법의 Chrome Hearts(2026-05-18) 결정으로 Schedule A 실무 기준이 정비되었습니다. ① 결제창에 주(State) 주소 입력이 가능하다는 캡처만으로는 대인관할이 불인정되며 실제 상업적 판매 또는 충분한 관할 관련 접촉의 입증이 요구됩니다(Liu). ② 헤이그 송달협약이 적용되는 중국 피고에 대해 이메일 대체 송달이 불허되므로 주소 불명 소명이나 정식 송달 경로가 필요합니다(Kangol). ③ 독립된 개별 침해 판매자들의 단순 병합은 Rule 20 위반으로 엄격히 심사됩니다(Chrome Hearts). ④ 테스트 구매가 일률적 법정 의무는 아니며 결여 자체가 곧바로 변호사비용 배상 대상이 되는 것은 아니지만 관할 흠결 시 동결 해제를 피할 수 없습니다(Louis Poulsen).",
+      whoShouldCare:
+        "미국 아마존, 테무, 이베이, 쇼피파이 등에서 브랜드 도용·위조품으로 피해를 입고 있는 K-소비재(뷰티, 패션, 건강기능식품, 캐릭터) IP 및 브랜드 관리자, 미국 현지 로펌에 Schedule A 가처분 소송을 위탁하고 있거나 검토 중인 사내 법무 담당자.",
+      whyItMatters:
+        "기존처럼 단순 스크린샷만 수집해 수백 개 계좌를 일괄 동결시키던 방식은 관할 흠결로 인한 소각하, 가처분 기각, 계좌 동결 해제 위험이 매우 높아졌습니다. 무차별적 대량 제소에서 탈피하여 사전 거래 입증과 적법 송달을 갖춘 정밀 집행 모델로 단속 루틴을 고도화해야 합니다.",
+      nextAction:
+        "① 현재 일리노이 북부연방지법 등에 계류 중인 Schedule A 사건의 피고별 관할 소명 자료 및 송달 경로를 현지 대리인과 점검합니다. ② 핵심 상위 침해 셀러를 대상으로 관할 주 내 주문·결제·배송 확인 자료를 사전 확보하는 테스트 구매 프로토콜을 정립합니다. ③ 중국 소재 피고 제소 시 플랫폼 내 주소 정보 확인 노력을 공식 기록하여 헤이그 협약 배제 사유(주소 불명) 소명에 대비합니다. ④ 사법 소송 진입 장벽이 높아진 만큼, 미국 상표 등록을 기반으로 한 Amazon Brand Registry 단속 및 CBP e-Recordation(세관 지재권 등록)을 상시 1차 방어선으로 병행 가동합니다.",
+      relatedGuideLinks: [
+        {
+          label: "UsaTm 제11장 · 모니터링, Marketplace, Domain, CBP 연계 대응",
+          href: `${getProductPathBySlug("usa")}/chapter/모니터링-marketplace-domain-cbp-연계-대응`
+        },
+        {
+          label: "UsaTm 제13장 · 집행 포럼 통합 플레이북: TTAB·연방법원·플랫폼·CBP 병행 운영",
+          href: `${getProductPathBySlug("usa")}/chapter/집행-포럼-통합-플레이북-ttab연방법원플랫폼cbp-병행-운영`
+        }
+      ]
+    }
+  ]
+};
+
 const euipoTimeLimitEquityDaysAlignmentIssue: BriefIssue = {
   slug: "2026-11-euipo-time-limit-equity-days-alignment",
   title:
@@ -752,6 +800,7 @@ const cnipaImplementingRulesDraftIssue: BriefIssue = {
 };
 
 const briefIssueSource: BriefIssue[] = [
+  usSeventhCircuitScheduleAIssue,
   euipoTimeLimitEquityDaysAlignmentIssue,
   wipoMadridRulesRepresentativeCancellationEmailIssue,
   cnipaImplementingRulesDraftIssue,

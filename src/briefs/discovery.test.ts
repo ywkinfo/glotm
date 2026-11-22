@@ -689,56 +689,49 @@ describe("brief discovery report", () => {
   // ⓑ가 더 미끄러지기 쉬운 쪽이다 — 최신 회차가 등록부 전체의 freshness를 끌어올리는 버그는
   // never-verified만 보는 테스트로는 잡히지 않는다. cnipa-trademark-office가 그 pin이다.
   it("reports verified sweeps only for the sources that were actually opened", () => {
-    const rows = summarizeSourceSweep(undefined, undefined, new Date("2026-09-13T00:00:00.000Z"));
-    const sweptNow = [
-      "kipo",
+    const rows = summarizeSourceSweep(undefined, undefined, new Date("2026-11-22T00:00:00.000Z"));
+
+    // 2026-11-22 회차에서 실제로 열린 11개 소스
+    const sweptOnNov22 = [
       "cnipa-official",
-      "euipo",
+      "cnipa-trademark-office",
+      "kipo",
+      "eu-customs-reform",
       "govuk-ipo",
       "uspto",
-      "eu-customs-reform",
+      "cbp-ipr",
       "impi",
       "inapi-chile",
-      "dof-mexico",
-      "inpi-argentina"
+      "wipo-madrid",
+      "dof-mexico"
     ];
 
-    for (const id of sweptNow) {
+    for (const id of sweptOnNov22) {
       const row = rows.find((entry) => entry.source.id === id);
-      expect(row?.lastVerifiedOn).toBe("2026-09-12");
+      expect(row?.lastVerifiedOn).toBe("2026-11-22");
       expect(row?.status).toBe("ok");
     }
 
-    // wipo-madrid는 2026-11-01 sweep으로 freshness가 옮겨갔다. 참조 시점(2026-09-13)보다
-    // 뒤지만 elapsedUtcDays가 Math.max(0, ...)이라 daysSinceVerified=0, status=ok이다.
-    const wipoMadrid = rows.find((entry) => entry.source.id === "wipo-madrid");
-    expect(wipoMadrid?.lastVerifiedOn).toBe("2026-11-01");
-    expect(wipoMadrid?.status).toBe("ok");
+    // 2026-09-12에 멈춘 소스 (이번 11-22 회차에서 차단/타임아웃으로 미실사)
+    const sweptOnSep12 = ["euipo", "inpi-argentina"];
+    for (const id of sweptOnSep12) {
+      const row = rows.find((entry) => entry.source.id === id);
+      expect(row?.lastVerifiedOn).toBe("2026-09-12");
+      expect(row?.status).toBe("overdue");
+    }
 
-    // 2026-09-13 회차는 `jpo` 하나만 열었다(캡처 근거). 부분 sweep이 그 소스의 freshness만 옮기고
-    // 같은 회차의 다른 소스를 건드리지 않는다는 것이 이 행의 요점이다.
+    // 2026-09-13 회차에서 캡처 근거로 실사된 jpo
     const jpo = rows.find((entry) => entry.source.id === "jpo");
     expect(jpo?.lastVerifiedOn).toBe("2026-09-13");
-    expect(jpo?.status).toBe("ok");
+    expect(jpo?.status).toBe("overdue");
 
-    // ⓑ 직전 회차(2026-08-30)에만 열린 소스. 이번 회차가 건드리지 않았으므로 날짜가 그대로여야 하고,
-    // weekly cadence라 13일이 지나 overdue로 떠야 한다.
-    const staleFromLastRound = rows.find((entry) => entry.source.id === "cnipa-trademark-office");
-    expect(staleFromLastRound?.lastVerifiedOn).toBe("2026-08-30");
-    expect(staleFromLastRound?.status).toBe("overdue");
-
-    // ⓐ 등록부 크기에 묶인 pin이다(= briefSources.length - sweptNow.length - 3 — jpo, cnipa-trademark-office, wipo-madrid). 소스를 추가하면
-    // 여기서 한 번 걸리고, 그때 "새 소스는 실사 이력 없음으로 시작한다"를 의식적으로 확인하게 된다.
-    const neverOpened = rows.filter(
-      (row) => ![...sweptNow, "jpo", "cnipa-trademark-office", "wipo-madrid"].includes(row.source.id)
-    );
-    expect(neverOpened).toHaveLength(4);
+    // cbp-ipr가 2026-11-22에 처음 실사되어 빠졌으므로 never-verified는 3개
+    const neverOpened = rows.filter((row) => row.status === "never-verified");
+    expect(neverOpened).toHaveLength(3);
     expect(neverOpened.map((row) => row.source.id).sort()).toEqual([
-      "cbp-ipr",
       "diario-oficial-chile",
       "samr",
       "sic-colombia"
     ]);
-    expect(neverOpened.every((row) => row.status === "never-verified")).toBe(true);
   });
 });
