@@ -593,7 +593,9 @@ export const briefCandidates: BriefCandidate[] = [
     sourceIds: ["kipo"],
     jurisdictions: ["Korea", "Certification Mark", "Counterfeit Enforcement"],
     relatedProductSlugs: ["china", "mexico", "europe", "usa", "japan"],
-    status: "ready",
+    status: "dropped",
+    droppedReason:
+      "2026-11-29 owner 결정: 1차 모집(2026-08호)에 이어 2기 추가모집은 별도 브리프 발행 계획이 없어 취소.",
     notes:
       "2026-11-22 verified sweep에서 KIPO 보도자료를 확인해 등록했다. 8월 1차 모집(2026-08호)에 이은 본격 시행(10-07) 및 1기 결과(81개사 신청: 삼양식품·LG생건·아모레·CJ제일제당·한국인삼공사·JYP 등), 2기 모집 공고(11-18~12-07, 정품인증기술비 최대 2억원 50% 지원)다. 실무 핵심: 정부 소유 인증표장 단속 공조 혜택을 받으려면 대상국에 기업 자신의 상표가 먼저 출원·등록되어 있어야 한다는 요건이 유지된다."
   },
